@@ -1,0 +1,25 @@
+[project]
+name = "knowledge-graph-rag-citations"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = []
+
+[dependency-groups]
+dev = [
+    "anthropic>=0.20.0",
+    "neo4j>=5.0.0",
+    "ollama>=0.1.0",
+    "openai>=1.0.0",
+    "pillow>=10.0.0",
+    "pymupdf>=1.23.0",
+    "streamlit>=1.28.0",
+]
+
+[build-system]
+requires = ["uv_build>=0.6.0"]
+build-backend = "uv_build"
+
+[tool.uv]
+package = true

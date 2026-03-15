@@ -1,0 +1,12 @@
+# Core (same as original)
+streamlit>=1.28.0
+ollama>=0.1.0
+neo4j>=5.0.0
+
+# PDF processing
+pymupdf>=1.23.0          # PDF rendering + text extraction (import as fitz)
+Pillow>=10.0.0           # Image handling
+
+# Vision LLM backends (install the one you use)
+anthropic>=0.20.0        # Claude claude-opus-4-20250514 vision (optional)
+openai>=1.0.0            # GPT-4o vision (optional)
